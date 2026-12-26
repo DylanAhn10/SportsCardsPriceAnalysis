@@ -1,0 +1,11 @@
+pandas
+requests
+python-dotenv
+matplotlib
+beautifulsoup4
+scikit-learn
+numpy
+nba_api
+
+
+
